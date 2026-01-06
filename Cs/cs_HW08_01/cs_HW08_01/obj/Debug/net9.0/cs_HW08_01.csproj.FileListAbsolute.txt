@@ -1,0 +1,14 @@
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\bin\Debug\net9.0\cs_HW08_01.exe
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\bin\Debug\net9.0\cs_HW08_01.deps.json
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\bin\Debug\net9.0\cs_HW08_01.runtimeconfig.json
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\bin\Debug\net9.0\cs_HW08_01.dll
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\bin\Debug\net9.0\cs_HW08_01.pdb
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\cs_HW08_01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\cs_HW08_01.AssemblyInfoInputs.cache
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\cs_HW08_01.AssemblyInfo.cs
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\cs_HW08_01.csproj.CoreCompileInputs.cache
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\cs_HW08_01.dll
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\refint\cs_HW08_01.dll
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\cs_HW08_01.pdb
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\cs_HW08_01.genruntimeconfig.cache
+C:\Ck\Sasitorn_OOP\Homework\HW08_683120100124\cs\cs_HW08_01\cs_HW08_01\obj\Debug\net9.0\ref\cs_HW08_01.dll

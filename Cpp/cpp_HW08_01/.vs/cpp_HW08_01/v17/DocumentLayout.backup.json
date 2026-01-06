@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Ck\\Sasitorn_OOP\\Homework\\HW08_683120100124\\cpp\\cpp_HW08_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A41255A8-381C-4285-98A5-35199B5B08E2}|cpp_HW08_01\\cpp_HW08_01.vcxproj|C:\\Ck\\Sasitorn_OOP\\Homework\\HW08_683120100124\\cpp\\cpp_HW08_01\\cpp_HW08_01\\cpp_HW08_01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A41255A8-381C-4285-98A5-35199B5B08E2}|cpp_HW08_01\\cpp_HW08_01.vcxproj|solutionrelative:cpp_HW08_01\\cpp_HW08_01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "cpp_HW08_01.cpp",
+              "DocumentMoniker": "C:\\Ck\\Sasitorn_OOP\\Homework\\HW08_683120100124\\cpp\\cpp_HW08_01\\cpp_HW08_01\\cpp_HW08_01.cpp",
+              "RelativeDocumentMoniker": "cpp_HW08_01\\cpp_HW08_01.cpp",
+              "ToolTip": "C:\\Ck\\Sasitorn_OOP\\Homework\\HW08_683120100124\\cpp\\cpp_HW08_01\\cpp_HW08_01\\cpp_HW08_01.cpp*",
+              "RelativeToolTip": "cpp_HW08_01\\cpp_HW08_01.cpp*",
+              "ViewState": "AgIAACMAAAAAAAAAAAAzwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T05:05:15.43Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
